@@ -5,6 +5,7 @@ name: kakebe_shared
 
 networks:
   kakebe_network:
+    name: kakebe_network
     driver: bridge
 
 volumes:
